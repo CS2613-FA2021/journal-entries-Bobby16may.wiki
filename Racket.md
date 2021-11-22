@@ -25,3 +25,8 @@ As a language with roots in the 1950s, Racket has access to many libraries, impl
 Racket has advantages in the use of its lists and maps, which are simple to understand in comparison to more complex structures used in some other languages. Lambda functions play a large part in implementing what would typically be a helper function on its own in another language. 
 
 Readability is...very much up to the user. Strong commenting is a necessity, and spacing is needed in order to keep structure straight, as a misplaced parenthesis can throw functions into chaos. 
+
+## Resources
+
+[Learn X in Y Minutes](https://learnxinyminutes.com/docs/racket/)
+[Racket-Lang.org](racket-lang.org)
